@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fafaff">
+  <meta name="description" content="Explore Chirag Goyal’s work in travel technology, industrial IoT and higher education. Detailed engineering case studies, experience and resume.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chirag Goyal · Full Stack Software Engineer">
+  <meta property="og:description" content="From travel automation to a multi-tenant university ERP. Selected engineering work in .NET, Angular and Azure.">
+    <meta name="twitter:card" content="summary">
+  <title>Chirag Goyal · Full Stack Software Engineer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mast">
+<header class="wrap"><a class="brand" href="#main"><b>CG</b> Chirag Goyal</a>
+<nav aria-label="Primary"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header></div>
+<main id="main"><div class="wrap hero">
+  <div class="intro"><p class="label">Full stack software engineer</p>
+    <h1>Chirag <em>Goyal</em></h1>
+    <p class="lead">I build enterprise applications with .NET, Angular and Azure, from travel automation at RateGain to industrial analytics at Cognizant.</p>
+    <p class="byline">SDE II at RateGain <span> / </span> Faridabad, India</p>
+    <div class="actions"><a class="button" href="#work">Explore my work</a><a class="quiet" href="assets/resume.pdf" download>Download Resume</a></div>
+  </div>
+  <figure class="art"><img id="hero-image" src="assets/photo.jpg" width="720" height="840" alt="Profile image for Chirag Goyal"><figcaption><span>C# &amp; .NET</span><span>Angular</span><span>Azure</span></figcaption></figure>
+</div>
+<div class="paper">
+<section id="about" class="wrap block about"><div class="about-heading"><h2>About me</h2></div>
+<div class="narrative">
+<p class="big">I’m a full stack developer based in Faridabad. I work across the Angular interface, the .NET services behind it and the Azure pipelines that put it into production.</p>
+<p>At RateGain, I design and deploy hotel and travel automation for enterprise clients. My work brings together booking workflows, data aggregation and integrations across several systems. I also work with product, QA and client teams to take features through staging and into production.</p>
+<p>I started at Cognizant building ASP.NET web features and MySQL-backed APIs. As a Programmer Analyst, I worked on AVEVA Insight &amp; Visualization, where Angular dashboards, SQL Server time-series data and configurable alerts help industrial customers monitor their assets. My responsibilities also included release automation and application security reviews.</p>
+<p>Outside my professional roles, I independently designed and deployed CampusERP, a multi-tenant university platform. I’m Microsoft certified in Azure development, DevOps engineering and Azure fundamentals. Before entering industry, I represented the student body at J.C. Bose University as its elected Student Council President.</p></div></section>
+<section id="work" class="wrap block"><p class="label">Selected engineering work</p><h2>CampusERP</h2>
+<div class="case"><div><p class="role">Independent project · Creator &amp; full stack developer</p>
+<p class="big">One platform for the journey from enrollment to graduation.</p>
+<p>I designed, built and deployed CampusERP so universities can manage academics and fees across multiple campuses. A teacher recording attendance and an administrator posting a fee both work within the permissions of their institution.</p>
+<div class="actions"><a class="button dark" href="https://ca-campuserp-web.victorioussand-afd1dd19.centralindia.azurecontainerapps.io/platform/login">Open live demo</a><a class="quiet" href="https://github.com/goyalchirag2001/CampusERP">Browse source code</a></div>
+</div><aside class="architecture"><p class="label">Deployment architecture</p><div class="node"><small>Application container</small><strong>Angular 22 + ASP.NET Core 10</strong></div><div class="wire"></div><div class="node"><small>Hosting &amp; authentication</small><strong>Azure Container Apps · Managed identity</strong></div><div class="wire"></div><div class="node"><small>Data, files &amp; secrets</small><strong>Azure SQL · Blob Storage · Key Vault</strong></div></aside></div>
+<div class="notes"><details open><summary>Campus and institution access</summary><p>Platform administrators, staff, teachers and students see role-specific dashboards. Institution- and campus-scoped permissions govern access. Backend and Angular tests include checks for crossing a tenant boundary.</p></details><details><summary>Academic records and payments</summary><p>Course registration feeds into attendance, timetables, assignments and examinations. Staff publish marks and results, manage progression, validate bulk Excel imports and reconcile student charges with Razorpay payments.</p></details><details><summary>Shipping to Azure</summary><p>A guarded pipeline builds and pushes the container to a private registry before deployment. The application accesses Azure SQL without a database password and stores cryptographic material in Key Vault. Private Blob Storage holds files, and backend and Angular tests guard the release workflow.</p></details></div>
+</section>
+<section id="experience" class="wrap block"><h2>Professional experience</h2>
+    <article class="job">
+      <div class="employer"><small>Feb 2025 – Present</small><h3>RateGain</h3><p>Noida, UP</p></div>
+      <div><h4>Software Development Engineer II — Full Stack</h4><ul>
+          <li>Architected and deployed intelligent hotel and travel bots using .NET Core microservices and Angular, automating data aggregation, booking workflows, and multi-system API integrations for global enterprise clients.</li>
+          <li>Engineered robust CI/CD pipelines on Azure DevOps, reducing deployment cycle time and improving release reliability across staging and production environments.</li>
+          <li>Delivered custom full-stack automation solutions with seamless REST API integration, ensuring high performance and scalability under concurrent workloads.</li>
+          <li>Applied Azure cloud-native architecture and cybersecurity best practices (OAuth 2.0, secure data transmission) to maintain data integrity and application compliance.</li>
+          <li>Collaborated with cross-functional product, QA, and client teams using Agile/Scrum methodology to ship features on schedule with high quality.</li>
+      </ul></div>
+    </article>
+    <article class="job">
+      <div class="employer"><small>Aug 2022 – Feb 2025</small><h3>Cognizant Technology Solutions</h3><p>Hyderabad</p></div>
+      <div><h4>Programmer Analyst — Full Stack Developer</h4><ul>
+          <li>Developed and maintained AVEVA Insight &amp; Visualization — a production-grade microservice-based industrial IoT data analytics platform serving real-time operational insights to enterprise clients.</li>
+          <li>Built feature-rich Angular 14 dashboards, asset monitoring tools, and configurable alert systems consuming .NET Core RESTful APIs, improving operational visibility for industrial clients.</li>
+          <li>Designed and optimized SQL Server database schemas and stored procedures, improving query performance for high-volume time-series data pipelines.</li>
+          <li>Implemented end-to-end CI/CD automation in Azure DevOps — build agents, multi-stage pipelines, automated test gates — cutting manual deployment effort significantly.</li>
+          <li>Led application security reviews and vulnerability remediation sprints, achieving zero critical CVEs across two consecutive release cycles.</li>
+          <li>Partnered with US-based clients and internal architects to translate business requirements into scalable, user-centric software solutions.</li>
+      </ul></div>
+    </article>
+    <article class="job">
+      <div class="employer"><small>Jan 2022 – Jul 2022</small><h3>Cognizant Technology Solutions</h3><p>Hyderabad</p></div>
+      <div><h4>Software Engineering Intern</h4><ul>
+          <li>Built full-stack web features using ASP.NET backend and JavaScript/HTML/CSS frontend for responsive enterprise application UIs.</li>
+          <li>Developed and integrated CRUD REST endpoints with server-side business logic, consumed by Angular front-end modules.</li>
+          <li>Managed MySQL database operations — schema design, data retrieval, and query optimization — supporting application data layers.</li>
+          <li>Applied OOP design patterns (Repository, Factory) to improve code reusability, maintainability, and testability standards.</li>
+      </ul></div>
+    </article>
+</section></div>
+<section id="skills" class="wrap block"><h2>Technical skills</h2><div class="grid">
+<div><h3>Backend &amp; data</h3><p>C#, ASP.NET Core, REST, GraphQL, EF Core, LINQ, SQL Server and MySQL.</p></div><div><h3>Web applications</h3><p>Angular, TypeScript, RxJS and Angular Material for data-heavy workflows and role-specific dashboards.</p></div><div><h3>Cloud &amp; delivery</h3><p>Docker, Azure Container Apps, App Service, Azure SQL and multi-stage Azure DevOps pipelines.</p></div><div><h3>Security &amp; quality</h3><p>JWT, OAuth 2.0, role-based access, tenant-boundary regression tests and release validation.</p></div></div></section>
+<div class="paper"><section class="wrap block"><h2>Education &amp; credentials</h2>
+<div class="case"><div><h3>Bachelor of Technology</h3><p>J.C. Bose University of Science and Technology, YMCA, Faridabad · 2018–2022</p><p>Elected Student Council President from 2020 to 2022. Received the Outstanding Achievement Award for Innovation Patent and Design Patent.</p></div><div class="certs"><h3>Microsoft certifications</h3>
+<a href="https://learn.microsoft.com/en-us/users/chiraggoyal-0457/credentials/dec38c2b05f7337"><small>AZ-400</small> DevOps Engineer Expert</a>
+<a href="https://learn.microsoft.com/en-us/users/chiraggoyal-0457/credentials/5da36a321e4b7af6"><small>AZ-204</small> Azure Developer Associate</a>
+<a href="https://learn.microsoft.com/en-us/users/chiraggoyal-0457/credentials/f994bffd17851a16"><small>AZ-900</small> Azure Fundamentals</a></div></div></section></div>
+</main><footer id="contact" class="wrap block"><p class="label">Contact</p><h2>Get in touch</h2><p>For engineering roles, collaborations or questions about CampusERP, email me directly.</p>
+<div class="actions"><a class="button" href="mailto:goyalchirag2001@gmail.com">Email Chirag</a><a class="quiet" href="https://linkedin.com/in/goyalchirag2001">LinkedIn</a><a class="quiet" href="https://github.com/goyalchirag2001">GitHub</a></div><div class="end">Chirag Goyal · Faridabad, India <a href="#main">Back to top</a></div></footer>
+</body>
+</html>
